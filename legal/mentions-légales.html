@@ -1,11 +1,215 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Mentions Légales | Nice-School</title>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link
+            href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Oswald:wght@200..700&display=swap"
+            rel="stylesheet">
 </head>
 <body>
+
+    <main>
+        <header>
+
+                    <div class="logo">
+                        <a href="/index.html">Nice-School</a>
+                    </div>
+                
+                    <nav>
+                        <a href="/about/about.html">À Propos</a>
+                        <a href="projects/projects.html">Diamond Technologies</a>
+                        <a href="/contact/contact.html"> Contact </a>
+                        <a href="/team/team.html"> Developpement </a>
+                
+                        <a href="https://discord.gg/nX5Cm899Kq" class="discord" target="_blank" rel="noopener noreferrer">
+                            <img src="https://img.icons8.com/ios-glyphs/50/ffffff/discord-logo.png" width="24" height="24" alt="">
+                            <span>Rejoignez notre serveur Discord !</span>
+                        </a>
+                    </nav>
+
+        </header>
+    </main>
+
+
     <h1> Mentions Légales </h1>
+
+    <h2>1. Éditeur du site</h2>
+    <p>
+        Le site <strong>Nice-School</strong> est édité dans le cadre d'un projet open-source
+        porté par <strong>Diamond Technologies</strong> (responsable de publication : MILKAA).
+        Contact : diamondtechnologies3@gmail.com.
+    </p>
+    
+    <h2>2. Hébergement et infrastructure</h2>
+    <p>
+    Le portail (dashboard) est hébergé sur un serveur en Europe géré par l'éditeur.
+    </p>
+    
+    <h2>3. Propriété intellectuelle</h2>
+    <p>
+        Le code source de Nice-School est distribué sous licence open-source. Les marques <em>ÉcoleDirecte</em> et <em>Discord</em> restent la
+        propriété de leurs détenteurs respectifs.
+    </p>
+    
+    <h2>4. Données personnelles et fonctionnement technique</h2>
+    <p>
+        Nice-School est un client tiers indépendant et non officiel. Les identifiants
+        utilisés pour la connexion à ÉcoleDirecte ne sont pas stockés de façon
+        persistante en base de données sur le serveur relais ; les préférences locales
+        peuvent être conservées dans le navigateur de l'utilisateur.
+    </p>
+    
+    <h2>5. Limitation de responsabilité</h2>
+    <p>
+        Le service est fourni « en l'état », sans garantie de disponibilité continue
+        en cas de modification de l'API tierce ou de maintenance.
+    </p>
+
+
+
+
 </body>
+<style>
+    :root {
+    --background-color: #101114;
+    --color: white;
+}
+
+
+
+
+* {
+    margin: 22;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--background-color);
+    color: white;
+    height: 2100px;
+    text-align: center;
+    font-family: "Nunito", sans-serif;
+}
+
+
+
+h1 {
+    text-align: center;
+    cursor: pointer;
+    font-size: 32px;
+    font-weight: 900;
+}
+
+
+footer {
+    text-align: center;
+    padding: 3rem 10%;
+    border-top: 1px solid rgba(255, 255, 255, 0.05);
+    font-size: 0.9rem;
+    margin-top: 4rem;
+    background-color: rgb(34, 40, 54);
+    border-radius: 5px; 
+    display: flex;
+    align-items: center;
+}
+
+footer a {
+    color: white;
+}
+
+.plan {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.linksocial {
+    /* background-color: rgb(255, 255, 255); /*/
+    border-radius: 5px;
+}
+
+.linksocial a{
+    text-decoration: none;
+}
+
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.5rem 10%;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(10px);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo a {
+    font-size: 1.5rem;
+    font-weight: 800;
+    letter-spacing: 3px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    text-decoration: none;
+    color: white;
+}
+
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+}
+
+nav a {
+    color: white;
+    font-size: 0.95rem;
+    text-decoration: none;
+    position: relative;
+}
+
+nav a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -4px;
+    width: 100%;
+    height: 1px;
+    background: currentColor;
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 0.3s ease;
+}
+
+nav a:hover::after {
+    transform: scaleX(1);
+}
+
+
+
+nav a.discord {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 16px;
+    background-color: #002bff;
+    color: #fff;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+nav a.discord::after {
+    display: none;
+    cursor: pointer;
+}
+
+
+</style>
 </html>
