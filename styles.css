@@ -1,0 +1,44 @@
+:root {
+    --background-color: #101114;
+    --color: white;
+}
+
+
+
+
+* {
+    margin: 22;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--background-color);
+    color: white;
+    height: 2100px;
+    text-align: center;
+    font-family: "Nunito", sans-serif;
+}
+
+
+
+h1 {
+    text-align: center;
+    cursor: pointer;
+    font-size: 32px;
+    font-weight: 900;
+}
+
+.btn {
+    border: none; 
+    border-radius: 5px;
+    cursor: pointer;
+    background-color: rgb(156, 86, 222);
+    color: white;
+    padding: 10px 10px;
+    font-weight: 800;
+}
+
+.btn a {
+    text-decoration: none;
+}
