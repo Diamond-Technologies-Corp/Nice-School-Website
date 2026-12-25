@@ -37,8 +37,38 @@ h1 {
     color: white;
     padding: 10px 10px;
     font-weight: 800;
+    font-size: 15px;
+    gap: 4px;
 }
 
-.btn a {
+a.btn {
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    background-color: rgb(156, 86, 222);
+    color: white;
+    padding: 10px 10px;
+    font-weight: 800;
+    font-size: 15px;
     text-decoration: none;
+}
+
+.btn:hover {
+    text-decoration: underline;
+}
+
+.Github {
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    background-color: rgb(63, 26, 98);
+    color: white;
+    padding: 10px 10px;
+    font-weight: 800;
+    font-size: 15px;
+    text-decoration: none;
+}
+
+.Github:hover {
+    text-decoration: underline;
 }
