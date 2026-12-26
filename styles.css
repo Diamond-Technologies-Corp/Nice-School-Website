@@ -1,170 +1,89 @@
 :root {
     --background-color: #101114;
-    --color: white;
+    --color: #ffffff;
 }
 
-
-
-
-* {
-    margin: 22;
+*,
+*::before,
+*::after {
+    margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
 
+html {
+    scroll-behavior: smooth;
+}
+
 body {
     background-color: var(--background-color);
-    color: white;
-    height: 2100px;
+    color: var(--color);
+    min-height: 100dvh;
     text-align: center;
     font-family: "Nunito", sans-serif;
+    overflow-x: clip;
+    padding-bottom: 4rem;
 }
 
-
-
-h1 {
-    text-align: center;
-    cursor: pointer;
-    font-size: 32px;
-    font-weight: 900;
-}
-
-.btn {
-    border: none; 
-    border-radius: 5px;
-    cursor: pointer;
-    background-color: rgb(156, 86, 222);
-    color: white;
-    padding: 10px 10px;
-    font-weight: 800;
-    font-size: 15px;
-    gap: 4px;
-}
-
-a.btn {
-    border: none;
-    border-radius: 5px;
-    cursor: pointer;
-    background-color: rgb(156, 86, 222);
-    color: white;
-    padding: 10px 10px;
-    font-weight: 800;
-    font-size: 15px;
-    text-decoration: none;
-}
-
-.btn:hover {
-    text-decoration: underline;
-}
-
-.Github {
-    border: none;
-    border-radius: 5px;
-    cursor: pointer;
-    background-color: rgb(63, 26, 98);
-    color: white;
-    padding: 10px 10px;
-    font-weight: 800;
-    font-size: 15px;
-    text-decoration: none;
-}
-
-.Github:hover {
-    text-decoration: underline;
-}
-
-.warning {
-    font-size: 20px;
-    background-color: rgb(161, 55, 167);
-    padding: 15px 20px;
-    border-radius: 5px;
-    cursor: pointer;
-    max-width: 500px;
-    margin: 0 auto;
-    line-height: 1.5;
-    font-size: 15px;
-}
-
-h2 {
-    margin-top: 60px;
-}
-
-.faq-item {
-    cursor: pointer;
-}
-
-.mail {
-    color: white;
-}
-
-footer {
-    text-align: center;
-    padding: 3rem 10%;
-    border-top: 1px solid rgba(255, 255, 255, 0.05);
-    font-size: 0.9rem;
-    margin-top: 4rem;
-    background-color: rgb(34, 40, 54);
-    border-radius: 5px; 
-    display: flex;
-    align-items: center;
-}
-
-footer a {
-    color: white;
-}
-
-.plan {
-    display: flex;
-    flex-direction: column;
-    gap: 10px;
-}
-
-.linksocial {
-    /* background-color: rgb(255, 255, 255); /*/
-    border-radius: 5px;
-}
-
-.linksocial a{
-    text-decoration: none;
-}
-
-
+/* Header & Navigation */
 header {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding: 1.5rem 10%;
+    flex-wrap: wrap;
+    gap: 0.75rem 1.25rem;
+    padding: 1rem 6%;
     border-bottom: 1px solid rgba(255, 255, 255, 0.05);
     backdrop-filter: blur(10px);
     position: sticky;
     top: 0;
     z-index: 100;
+    background-color: rgba(16, 17, 20, 0.85);
 }
 
 .logo a {
-    font-size: 1.5rem;
+    font-size: clamp(1.1rem, 4vw, 1.5rem);
     font-weight: 800;
-    letter-spacing: 3px;
-    display: flex;
+    letter-spacing: 2px;
+    display: inline-flex;
     align-items: center;
     gap: 8px;
     text-decoration: none;
-    color: white;
+    color: var(--color);
+    white-space: nowrap;
 }
-
 
 nav {
     display: flex;
     align-items: center;
-    gap: 2rem;
+    flex-wrap: wrap;
+    gap: 0.75rem 1.5rem;
 }
 
 nav a {
-    color: white;
-    font-size: 0.95rem;
+    color: var(--color);
+    font-size: clamp(0.85rem, 3.2vw, 0.95rem);
     text-decoration: none;
     position: relative;
+    white-space: nowrap;
 }
+
+
+
+
+.actions {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    padding: 0 1rem;
+    margin-top: 1.5rem;
+}
+
+
+
+
+
 
 nav a::after {
     content: "";
@@ -183,13 +102,11 @@ nav a:hover::after {
     transform: scaleX(1);
 }
 
-
-
 nav a.discord {
     display: inline-flex;
     align-items: center;
     gap: 8px;
-    padding: 10px 16px;
+    padding: 8px 14px;
     background-color: #002bff;
     color: #fff;
     border-radius: 10px;
@@ -198,5 +115,137 @@ nav a.discord {
 
 nav a.discord::after {
     display: none;
+}
+
+/* Typo & Contenu */
+h1 {
+    text-align: center;
     cursor: pointer;
+    font-size: clamp(1.75rem, 6vw, 2.5rem);
+    font-weight: 900;
+    line-height: 1.2;
+    padding: 0 1rem;
+    text-wrap: balance;
+}
+
+h2 {
+    margin-top: 3.5rem;
+    padding: 0 1rem;
+    font-size: clamp(1.35rem, 4.5vw, 1.85rem);
+}
+
+/* Boutons */
+.btn,
+a.btn,
+.Github {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    color: white;
+    padding: 10px 14px;
+    font-weight: 800;
+    font-size: 0.95rem;
+    text-decoration: none;
+}
+
+.btn,
+a.btn {
+    background-color: rgb(156, 86, 222);
+}
+
+.Github {
+    background-color: rgb(63, 26, 98);
+}
+
+.btn:hover,
+.Github:hover {
+    text-decoration: underline;
+}
+
+/* Bandeau confidentialité */
+.warning {
+    background-color: rgb(161, 55, 167);
+    padding: 15px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    max-width: min(500px, calc(100% - 2rem));
+    margin: 1.5rem auto;
+    line-height: 1.5;
+    font-size: 0.95rem;
+}
+
+.faq-item {
+    cursor: pointer;
+    padding: 0 1rem;
+}
+
+.mail {
+    color: white;
+    overflow-wrap: anywhere;
+}
+
+/* Footer */
+footer {
+    text-align: left;
+    padding: 2.5rem 6%;
+    border-top: 1px solid rgba(255, 255, 255, 0.05);
+    font-size: 0.9rem;
+    margin-top: 4rem;
+    background-color: rgb(34, 40, 54);
+    border-radius: 10px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 2rem;
+}
+
+footer a {
+    color: white;
+}
+
+.plan {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.linksocial {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    border-radius: 5px;
+}
+
+.linksocial a {
+    text-decoration: none;
+}
+
+/* Mobile */
+@media (max-width: 640px) {
+    header {
+        padding: 0.85rem 1rem;
+    }
+
+    nav {
+        width: 100%;
+        justify-content: center;
+        gap: 0.6rem 1rem;
+    }
+
+    .btn,
+    a.btn,
+    .Github {
+        width: 100%;
+        max-width: 340px;
+    }
+
+    footer {
+        text-align: center;
+        justify-content: center;
+    }
 }
