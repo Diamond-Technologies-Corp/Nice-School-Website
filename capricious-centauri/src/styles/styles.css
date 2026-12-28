@@ -1,7 +1,10 @@
 :root {
-    --background-color: #101114;
+    --background-color: #582e50; /* #7e3673 /*/
     --color: #ffffff;
 }
+
+/* #101114; /*/
+
 
 *,
 *::before,
@@ -22,7 +25,9 @@ body {
     text-align: center;
     font-family: "Nunito", sans-serif;
     overflow-x: clip;
-    padding-bottom: 4rem;
+    padding-bottom: 0rem;
+    flex-direction: column;
+    display: flex;
 }
 
 /* Header & Navigation */
@@ -45,7 +50,9 @@ header {
 
 
 
-
+main {
+    flex: 1;
+}
 
 
 h1 {

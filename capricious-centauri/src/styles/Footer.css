@@ -10,10 +10,12 @@ footer {
     padding: 2.5rem 8%;
     font-size: 0.9rem;
     text-align: left;
-    background-color: rgb(34, 40, 54);
+    background-color: rgb(96, 40, 113);
     border-top: 1px solid rgba(255, 255, 255, 0.08);
     border-radius: 5px;
 }
+
+/* rgb(34, 40, 54); /*/
 
 footer p {
     grid-area: texte;
