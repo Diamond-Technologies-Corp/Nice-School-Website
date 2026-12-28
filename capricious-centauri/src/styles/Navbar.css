@@ -10,6 +10,11 @@
     white-space: nowrap;
 }
 
+header {
+    background-color: #0F0B1A;
+    border-bottom: 1px solid #2E2547;
+}
+
 nav {
     display: flex;
     align-items: center;
